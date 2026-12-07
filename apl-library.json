@@ -1,0 +1,20 @@
+{
+  "name": "doppler_sdk",
+  "package": "doppler-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة doppler_sdk — مكتبة dopplersdk للغة APL للغة APL",
+  "description": "مكتبة dopplersdk للغة APL. كلمات عربية للغة APL تلف حزمة dopplersdk.",
+  "entry": "doppler_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "doppler-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "doppler_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-doppler_sdk"
+}
